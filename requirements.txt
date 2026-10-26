@@ -1,0 +1,4 @@
+# Aula 1 — base
+streamlit>=1.40
+pandas>=2.2
+pytest>=8.0

@@ -1,0 +1,21 @@
+# Ambiente
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Segredos
+.env
+.streamlit/secrets.toml
+
+# Dados (versionamos só a estrutura)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Experimentos (Aula de ML)
+mlruns/
+
+# Editor
+.vscode/
