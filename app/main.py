@@ -11,6 +11,8 @@ paginas = {
     "Análise": [
         st.Page("views/exploracao.py", title="Exploração de dados", icon=":material/bar_chart:"),
         st.Page("views/previsao.py", title="Previsão de produtividade", icon=":material/trending_up:"),
+        st.Page("views/zonas.py", title="Zonas produtivas", icon=":material/scatter_plot:"),
+        st.Page("views/indicadores.py", title="Indicadores da safra", icon=":material/monitoring:"),
     ],
     "Inteligência artificial": [
         st.Page("views/assistente.py", title="Agrônomo virtual", icon=":material/smart_toy:"),

@@ -18,15 +18,20 @@ streamlit run app/main.py
 
 ## Roteiro
 
-| Aula | Entrega |
-|---|---|
-| 1 | Estrutura do projeto + app Streamlit base |
-| 2 | Coleta de dados do IBGE (SIDRA) e página de exploração |
-| 3 | Dados climáticos e feature engineering |
-| 4 | Modelo de produtividade + SHAP + MLflow |
-| 5 | NDVI via satélite + mapa interativo |
-| 6 | Agrônomo virtual (LLM + RAG + tools) |
-| 7 | Testes, Docker, CI e deploy |
+| Aula | Entrega | Competências |
+|---|---|---|
+| 1 ✅ | Estrutura do projeto + app Streamlit base | Python, testes (pytest), Git |
+| 2 | Dados de produtividade do IBGE + página de exploração | APIs, pandas, cache no Streamlit |
+| 3 | Clima do INMET em **PySpark no Databricks** (bronze → silver → gold) | PySpark, Databricks, big data |
+| 4 | Análise exploratória e engenharia de atributos | NumPy, pandas, Matplotlib |
+| 5 | Modelo de produtividade (supervisionado) + SHAP + MLflow | scikit-learn, LightGBM, **Spark MLlib** |
+| 6 | Zonas produtivas: agrupamento de municípios (não supervisionado) | K-means, PCA |
+| 7 | Painel de indicadores e previsão da safra (KPIs) | séries temporais, previsão |
+| 8 | NDVI via satélite + mapa interativo | sensoriamento remoto, geoprocessamento |
+| 9 | Agrônomo virtual: RAG + agente com *tools* | IA generativa, IA agêntica, dados não estruturados |
+| 10 | Testes, Docker, CI e deploy | MLOps, engenharia de software |
+
+**Trilha paralela (fora do app):** SAS — reproduzir uma análise do projeto no SAS OnDemand for Academics.
 
 ## Estrutura
 

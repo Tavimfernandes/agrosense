@@ -19,3 +19,5 @@ mlruns/
 
 # Editor
 .vscode/
+
+Claude outputs/

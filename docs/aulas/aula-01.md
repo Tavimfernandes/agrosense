@@ -126,9 +126,13 @@ Crie o repositório no GitHub e faça o push. A partir de agora, um commit por e
 
 ## 5. Perguntas de fixação
 1. O que acontece no Streamlit quando você muda o valor de um `number_input`?
+Resposta: ele renderiza novamente a tela pois não há um controlador de estado
 2. Por que a regra de cálculo não deve ficar dentro de `inicio.py`?
+inicio.py é camada visual, está em app. Camada lógica e regra de cálculo deve ficar em src/
 3. Qual a diferença entre `pip install -e .` e `pip install agrosense`?
+`pip install -e .` instala o projeto em modo editável e o install agrosense eu não sei
 4. Por que `data/raw/` está no `.gitignore`?
+não sei
 
 Quando terminar, me mande seu `utils.py` (ou só diga "terminei") e as respostas — eu corrijo
 e seguimos para a **Aula 2: coleta de dados do IBGE e página de exploração**.

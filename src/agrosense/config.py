@@ -21,6 +21,14 @@ UFS_CENTRO_OESTE = {
     "DF": "Distrito Federal",
 }
 
+# Códigos do IBGE de cada UF (usados nas APIs do IBGE)
+CODIGOS_UF_CENTRO_OESTE = {
+    "MS": "50",
+    "MT": "51",
+    "GO": "52",
+    "DF": "53",
+}
+
 # Uma saca de soja tem 60 kg (padrão do mercado brasileiro)
 KG_POR_SACA = 60
 

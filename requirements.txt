@@ -2,3 +2,7 @@
 streamlit>=1.40
 pandas>=2.2
 pytest>=8.0
+
+# Aula 2 — dados
+requests>=2.32
+pyarrow>=15
