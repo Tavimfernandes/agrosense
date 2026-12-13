@@ -60,8 +60,8 @@ st.line_chart(serie, x_label="Ano", y_label="sacas/ha")
 
 # ---------------- Exercício 3 ----------------
 st.subheader(f"Produção por estado em {fim}")
-# TODO (Exercício 3 — Aula 2): gráfico de barras com a produção de cada estado no último ano.
-st.info("Exercício 3 da Aula 2 pendente — veja docs/aulas/aula-02.md")
+producao_por_estado = ultimo_ano.set_index("local")["producao_t"]
+st.bar_chart(producao_por_estado, x_label="Estado", y_label="toneladas")
 
 # ---------------- Tabela ----------------
 with st.expander("Ver dados"):

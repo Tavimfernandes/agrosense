@@ -103,12 +103,14 @@ def converter_valores(df: pd.DataFrame) -> pd.DataFrame:
         "X"    -> dado omitido por sigilo               => deve virar vazio (NaN)
     """
     df = df.copy()
-    # TODO (Exercício 1 — Aula 2). Veja o exemplo resolvido no material da aula.
-    #   1. Na coluna "valor", troque "-" por "0"            -> .replace(...)
+    # 1. Na coluna "valor", troque "-" por "0" 
+    df["valor"] = df["valor"].replace("-", "0")
     #   2. Converta "valor" para número; o que não for número vira NaN
-    #                                                       -> pd.to_numeric(..., errors="coerce")
+    df["valor"] = pd.to_numeric(df["valor"], errors="coerce")
     #   3. Converta "ano" para inteiro                     -> .astype(int)
-    raise NotImplementedError("Exercício 1 da Aula 2 pendente")
+    df["ano"] = df["ano"].astype(int)
+
+    return df
 
 
 def pivotar(df: pd.DataFrame) -> pd.DataFrame:
@@ -133,10 +135,10 @@ def pivotar(df: pd.DataFrame) -> pd.DataFrame:
 def adicionar_sacas_ha(df: pd.DataFrame) -> pd.DataFrame:
     """Cria a coluna "rendimento_sc_ha" a partir de "rendimento_kg_ha"."""
     df = df.copy()
-    # TODO (Exercício 2 — Aula 2)
     #   Reaproveite a função kg_ha_para_sacas_ha da Aula 1 (já importada lá em cima).
     #   Dica: ela funciona com uma coluna inteira de uma vez, não só com um número!
-    raise NotImplementedError("Exercício 2 da Aula 2 pendente")
+    df["rendimento_sc_ha"] = kg_ha_para_sacas_ha(df["rendimento_kg_ha"])
+    return df
 
 
 def limpar_pam(df_bruto: pd.DataFrame) -> pd.DataFrame:
